@@ -134,21 +134,4 @@ Konfigurasi atau alamat yang tidak valid memunculkan `ValueError`.
 - Bakhshalipour, M., dkk. (2019). Evaluation of hardware data prefetchers on server processors. *ACM Computing Surveys*, 52(3). https://doi.org/10.1145/3312740
 - Hennessy, J. L., & Patterson, D. A. (2019). *Computer Architecture: A Quantitative Approach* (6th ed.). Morgan Kaufmann.
 
-## Penggunaan AI generatif
 
-Draf awal kode, pengujian, dan laporan dibantu Claude (Anthropic). Seluruh eksperimen dijalankan ulang dan
-diverifikasi oleh anggota kelompok.
-
-## Tim
-
-| Peran | Nama | NPM |
-|---|---|---|
-| Architecture designer | [nama] | [NPM] |
-| Simulation engineer | [nama] | [NPM] |
-| Performance analyst | [nama] | [NPM] |
-
-Dosen pengampu: [nama dosen]
-
-## Lisensi
-
-[Pilih lisensi, misalnya MIT, atau tulis "Hak cipta untuk keperluan akademik".]
